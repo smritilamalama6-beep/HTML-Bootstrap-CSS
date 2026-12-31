@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <!-- Bootstrap 5 CSS CDN -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Header / Navbar -->
+    <header class="container py-3">
+        <div class="d-flex justify-content-between align-items-center flex-wrap">
+            <!-- Brand -->
+            <div class="d-flex align-items-center gap-3">
+                <div class="logo-circle">L</div>
+                <h1 class="m-0 fw-normal" style="font-size: 2.2rem;">Smriti Lama</h1>
+            </div>
+            <!-- Navigation -->
+            <nav>
+                <ul class="nav-list d-flex gap-4 m-0 p-0 align-items-center">
+                    <li class="fw-bold fs-5">Unordered List</li>
+                    <li><a href="#css-box-model" class="nav-link-custom">CSS Box Model</a></li>
+                    <li><a href="#bootstrap" class="nav-link-custom">Bootstrap</a></li>
+                    <li><a href="#multimedia" class="nav-link-custom">Multimedia</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Top Main Section: Form, Lists & Table -->
+    <main class="container-fluid px-0">
+        <div class="row g-0 top-section border-top border-bottom border-4">
+            
+            <!-- Left Column: Enter details Form -->
+            <div class="col-md-6 p-4 bg-white border-end border-4">
+                <h2 class="text-center fs-3 mb-5">Enter details</h2>
+                
+                <form class="px-4 mx-auto" style="max-width: 500px;">
+                    <div class="mb-4">
+                        <label for="name" class="form-label fs-5">Name:</label>
+                        <input type="text" class="form-control py-2" id="name" placeholder="your name">
+                    </div>
+                    <div class="mb-4">
+                        <label for="email" class="form-label fs-5">Email:</label>
+                        <input type="email" class="form-control py-2" id="email" placeholder="yourmail@gmail.com">
+                    </div>
+                    <div class="mb-4">
+                        <label for="password" class="form-label fs-5">Password:</label>
+                        <input type="password" class="form-control py-2" id="password" placeholder="**************">
+                    </div>
+                    <div class="text-center mt-4">
+                        <button type="submit" class="btn btn-purple px-5 py-2 text-white" style="background-color: #8a4af3;">Submit</button>
+                    </div>
+                </form>
+            </div>
+
+            <!-- Right Column: Ordered List, Description List & Table -->
+            <div class="col-md-6 p-4 bg-white">
+                <div class="row">
+                    
+                    <!-- Ordered & Description List -->
+                    <div class="col-md-6">
+                        <h2 class="fs-2">Ordered List</h2>
+                        <ol type="i" class="lh-lg">
+                            <li>Content 1</li>
+                            <li>Content 2</li>
+                            <li>Content 3</li>
+                            <li>Content 4</li>
+                        </ol>
+                    </div>
+                    <div class="col-md-6">
+                        <h2 class="fs-2">Description List</h2>
+                        <dl class="lh-lg">
+                            <dt>Name:</dt>
+                            <dd class="d-inline fw-normal">Smriti Lama</dd><br>
+                            <dt>Faculty:</dt>
+                            <dd class="d-inline fw-normal">BCT</dd><br>
+                            <dt>Roll no:</dt>
+                            <dd class="d-inline fw-normal">HCOE081BCT038</dd>
+                        </dl>
+                    </div>
+
+                    <!-- Table Section tailored to your details -->
+                    <div class="col-12 mt-4">
+                        <h2 class="fs-1 mb-3">Table</h2>
+                        <table class="table table-bordered border-dark text-center align-middle" style="max-width: 500px;">
+                            <thead>
+                                <tr>
+                                    <th class="fw-bold">Field</th>
+                                    <th class="fw-bold">Details</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td>Student Name</td>
+                                    <td>Smriti Lama</td>
+                                </tr>
+                                <tr>
+                                    <td>Faculty</td>
+                                    <td>BCT</td>
+                                </tr>
+                                <tr>
+                                    <td>Roll Number</td>
+                                    <td>HCOE081BCT038</td>
+                                </tr>
+                            </tbody>
+                            <tfoot>
+                                <tr>
+                                    <td>College</td>
+                                    <td>HCOE</td>
+                                </tr>
+                            </tfoot>
+                        </table>
+                    </div>
+
+                </div>
+            </div>
+
+        </div>
+    </main>
+
+    <!-- Section 1: CSS Box Model -->
+    <section id="css-box-model" class="container-fluid py-4 bg-white border-bottom border-4">
+        <h2 class="text-center fs-1 mb-5">CSS box model</h2>
+        
+        <div class="box-model mx-auto">
+            <p class="m-0 pt-4 ps-4">Text</p>
+        </div>
+    </section>
+
+    <!-- Section 2: Bootstrap Form -->
+    <section id="bootstrap" class="container py-4 border-bottom border-4">
+        <h2 class="text-center fs-1 mb-5">Bootstrap</h2>
+        
+        <div class="mx-auto" style="max-width: 900px;">
+            <div class="mb-5">
+                <label for="bootstrapEmail" class="form-label fw-bold fs-5">Email address</label>
+                <input type="email" class="form-control form-control-lg" id="bootstrapEmail" placeholder="name@example.com">
+            </div>
+            <div class="mb-4">
+                <label for="bootstrapTextarea" class="form-label fst-italic fs-5">Example textarea</label>
+                <textarea class="form-control form-control-lg" id="bootstrapTextarea" rows="6"></textarea>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 3: Multimedia -->
+    <section id="multimedia" class="container py-5">
+        <h2 class="text-center fs-1 mb-5">Multimedia</h2>
+        
+        <div class="row justify-content-center gap-4 mx-auto" style="max-width: 1000px;">
+            <!-- Image Box -->
+            <div class="col-md-5">
+                <div class="border p-2" style="height: 380px;">
+                    <img src="image.jpg" alt="Smriti Lama" class="img-fluid w-100 h-100 object-fit-contain">
+                </div>
+            </div>
+
+            <!-- Video Box -->
+            <div class="col-md-5">
+                <div class="bg-black w-100 h-100" style="min-height: 380px;">
+                    <video controls class="w-100 h-100">
+                        <source src="video.mp4" type="video/mp4">
+                        Your browser does not support the video tag.
+                    </video>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="container py-4">
+        <h2 class="text-center fs-1">Copyright HCOE</h2>
+    </footer>
+
+    <!-- Bootstrap 5 JS Bundle -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
